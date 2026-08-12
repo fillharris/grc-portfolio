@@ -427,3 +427,14 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+# Office & PDF Temporary / Draft Files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+*.tmp
+
+# Local Environment & Sensitive Files
+.env
+*.log
+drafts/
